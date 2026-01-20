@@ -1,0 +1,35 @@
+SALES ANALYTICS REPORT
+=====================
+
+Region Wise Sales:
+South: 889332.0
+East: 467969.0
+North: 1321605.0
+West: 848902.0
+
+Product Wise Sales:
+USB Cable: 7622.0
+Laptop Charger: 55556.0
+Wireless Mouse: 49981.0
+MouseWireless: 6784.0
+Mouse: 40297.0
+LaptopPremium: 2069871.0
+MonitorLED: 132104.0
+Webcam: 128187.0
+External Hard Drive: 60210.0
+WebcamHD: 17862.0
+Keyboard: 26392.0
+External Hard Drive1TB: 103227.0
+Laptop: 184329.0
+Wireless MouseGaming: 15923.0
+Monitor: 493759.0
+Headphones: 102422.0
+Laptop Charger65W: 19922.0
+KeyboardMechanical: 13360.0
+
+Top 5 Products by Revenue:
+LaptopPremium: 2069871.0
+Monitor: 493759.0
+Laptop: 184329.0
+MonitorLED: 132104.0
+Webcam: 128187.0
